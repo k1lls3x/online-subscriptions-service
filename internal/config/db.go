@@ -34,7 +34,7 @@ func OpenPools(ctx context.Context, cfg Config) *Pools {
 		log.Fatal().Msg("DATABASE_URL (or DATABASE_URL) is required")
 	}
 
-	databaseURL := openPool(ctx, cfg.DatabaseURL, "auth")
+	databaseURL := openPool(ctx, cfg.DatabaseURL, "subscriptions")
 
-	return &Pools{DB: databaseURL,  }
+	return &Pools{DB: databaseURL}
 }
